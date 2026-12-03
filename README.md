@@ -14,7 +14,7 @@ A high-throughput, distributed telemetry ingestion and real-time tracking engine
 ```
                        +------------------------+
                        |   Flutter Mobile App   |
-                       | (SQLite Offline Buffer)|
+                       |                        |
                        +-----------+------------+
                                    |
                              MQTT / HTTP POST
