@@ -160,7 +160,7 @@ docker-compose ps
 │   │   ├── components/     # Map components & layer controls
 │   │   └── hooks/          # WebSocket hooks
 │   └── Dockerfile
-├── mobile/                 # Flutter driver telemetry app (SQLite buffer)
+├── mobile/                 # Flutter driver telemetry app 
 ├── docker-compose.yml      # Orchestration file
 └── README.md
 ```
